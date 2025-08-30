@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+* {
+  outline: none;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-weight: 400;
+  background-color: white;
+  font-family: "Inter", sans-serif !important;
+}
+a,
+span {
+  font-weight: 400;  font-weight: 400;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+p,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* main padding */
+.main-padding {
+  padding: 80px 0;
+}
+.main-heading{
+  
+font-size: 16px;
+
+ color:#787486; 
+
+}
+
+.dbtn{
+    border: 1px solid #787486;
+    background-color: white;
+    padding:10px 20px;
+    border-radius: 10px;
+        padding: 10px 32px;
+    font-size: 16px;
+    color:#787486;
+}
